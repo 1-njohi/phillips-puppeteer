@@ -4,7 +4,7 @@
   "main": "bot.js",
   "type": "module",
   "scripts": {
-    "start": "tail -f /dev/null"
+    "start": "node -e \"console.log('Bot is ready. Waiting for manual trigger...'); setInterval(() => {}, 1000);\""
   },
   "dependencies": {
     "axios": "^1.22.0",
