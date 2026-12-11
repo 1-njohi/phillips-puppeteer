@@ -1,0 +1,7 @@
+node bot.js \
+  --email "Sire" \
+  --password "dsDE#%GDssrui!RF2345" \
+  --targets '[
+    {"id": 57480, "url": "https://phillipsauctioneers.co.ke/product/kbz-205e-toyota-avensis/", "max_bid": 800000, "name": "Toyota Avensis"},
+    {"id": 57479, "url": "https://phillipsauctioneers.co.ke/product/kdx-014j-toyota-land-cruiser-prado/", "max_bid": 2500000, "name": "Prado"}
+  ]'
