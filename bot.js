@@ -1,4 +1,5 @@
-import puppeteer from "puppeteer-core";
+// import puppeteer from "puppeteer-core";
+import puppeteer from "puppeteer";
 import yargs from "yargs";
 import { hideBin } from "yargs/helpers";
 import axios from "axios";
@@ -187,7 +188,7 @@ const runVehicleBot = async (browser, target, index) => {
 // ─────────────────────────────────────────────────────────────────
 const run = async () => {
   const browser = await puppeteer.launch({
-    executablePath: "/usr/bin/google-chrome",
+    // executablePath: "/usr/bin/google-chrome",
     args: [
       "--no-sandbox",
       "--disable-setuid-sandbox",
