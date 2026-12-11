@@ -195,7 +195,9 @@ const run = async () => {
       // THE CRUCIAL FLAGS:
       "--disable-background-timer-throttling",
       "--disable-backgrounding-occluded-windows",
-      "--disable-renderer-backgrounding"
+      "--disable-renderer-backgrounding",
+      "--disable-dev-shm-usage", // <-- PREVENTS CRASHES
+      "--single-process"    
     ],
     headless: "new",
   });
