@@ -38,7 +38,7 @@ const log = (vehicleId, msg, type = "INFO") => {
 
 const getLivePrice = async (productId) => {
   try {
-    const url = `http://localhost:3000/wp-json/wc/store/v1/products/${productId}`;
+    const url = `https://phillipsauctioneers.co.ke/wp-json/wc/store/v1/products/${productId}`;
     const response = await axios.get(url, { timeout: 3000 });
     return parseFloat(response.data.prices.price);
   } catch (error) {
@@ -48,7 +48,7 @@ const getLivePrice = async (productId) => {
 
 const login = async (page, email, password) => {
   console.log("Logging in to master session...");
-  await page.goto("http://localhost:3000/my-account", {
+  await page.goto("https://phillipsauctioneers.co.ke/my-account", {
     waitUntil: "domcontentloaded",
     timeout: 60000,
   });
